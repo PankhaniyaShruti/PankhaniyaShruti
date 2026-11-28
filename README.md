@@ -80,8 +80,6 @@
 
 ---
 
-### 📈 GitHub Activity & Consistency
-
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PankhaniyaShruti&show_icons=true&hide_border=true&bg_color=1c1917&title_color=f5f5f4&text_color=d6d3d1&icon_color=a8a29e" />
-  <img width="49%" src="
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:78716c,50:44403c,100:1c1917&height=100&section=footer" />
+</div>
